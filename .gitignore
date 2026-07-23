@@ -1,0 +1,48 @@
+# ─── Build artefacts ──────────────────────────────────────────────────────────
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+
+# ─── Compiled binaries & object files ─────────────────────────────────────────
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+PolynomialCalc
+PolynomialCalc.exe
+
+# ─── IDE / Editor generated files ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# ─── Dependency & package managers ───────────────────────────────────────────
+vcpkg_installed/
+_deps/
+
+# ─── OS-generated files ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Clangd / compile_commands.json ──────────────────────────────────────────
+compile_commands.json
+.cache/
